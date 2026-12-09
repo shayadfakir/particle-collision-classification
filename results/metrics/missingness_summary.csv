@@ -1,0 +1,31 @@
+feature,group,total_missing_count,total_missing_pct,signal_missing_pct,background_missing_pct,description
+DER_mass_MMC,DER,124602,15.228087671313236,3.28695092287881,21.425229914717143,Estimated mass m_H of the Higgs boson candidate via Missing Mass Calculator [GeV]
+DER_mass_transverse_met_lep,DER,0,0.0,0.0,0.0,Transverse mass between missing transverse energy and lepton [GeV]
+DER_mass_vis,DER,0,0.0,0.0,0.0,Invariant mass of the hadronic tau and the lepton [GeV]
+DER_pt_h,DER,0,0.0,0.0,0.0,"Modulus of vector sum of transverse momentum of tau, lepton, and MET [GeV]"
+DER_deltaeta_jet_jet,DER,580253,70.91494161845331,61.902632708541994,75.59209769101393,Absolute pseudorapidity separation between two jets (undefined if PRI_jet_num <= 1)
+DER_mass_jet_jet,DER,580253,70.91494161845331,61.902632708541994,75.59209769101393,Invariant mass of the two leading jets (undefined if PRI_jet_num <= 1) [GeV]
+DER_prodeta_jet_jet,DER,580253,70.91494161845331,61.902632708541994,75.59209769101393,Product of pseudorapidities of two leading jets (undefined if PRI_jet_num <= 1)
+DER_deltar_tau_lep,DER,0,0.0,0.0,0.0,Delta-R separation sqrt(d_eta^2 + d_phi^2) between hadronic tau and lepton
+DER_pt_tot,DER,0,0.0,0.0,0.0,"Modulus of vector sum of MET and p_T of tau, lepton, and up to two jets [GeV]"
+DER_sum_pt,DER,0,0.0,0.0,0.0,"Scalar sum of p_T moduli of tau, lepton, and all jets [GeV]"
+DER_pt_ratio_lep_tau,DER,0,0.0,0.0,0.0,Ratio of lepton p_T to hadronic tau p_T
+DER_met_phi_centrality,DER,0,0.0,0.0,0.0,Centrality of azimuthal angle of MET vector w.r.t. tau and lepton
+DER_lep_eta_centrality,DER,580253,70.91494161845331,61.902632708541994,75.59209769101393,Centrality of lepton pseudorapidity w.r.t. two jets (undefined if PRI_jet_num <= 1)
+PRI_tau_pt,PRI,0,0.0,0.0,0.0,Transverse momentum p_T of the hadronic tau [GeV]
+PRI_tau_eta,PRI,0,0.0,0.0,0.0,Pseudorapidity eta of the hadronic tau
+PRI_tau_phi,PRI,0,0.0,0.0,0.0,Azimuthal angle phi of the hadronic tau [rad]
+PRI_lep_pt,PRI,0,0.0,0.0,0.0,Transverse momentum p_T of the lepton (electron or muon) [GeV]
+PRI_lep_eta,PRI,0,0.0,0.0,0.0,Pseudorapidity eta of the lepton
+PRI_lep_phi,PRI,0,0.0,0.0,0.0,Azimuthal angle phi of the lepton [rad]
+PRI_met,PRI,0,0.0,0.0,0.0,Missing transverse energy E_T^miss [GeV]
+PRI_met_phi,PRI,0,0.0,0.0,0.0,Azimuthal angle phi of missing transverse energy [rad]
+PRI_met_sumet,PRI,0,0.0,0.0,0.0,Total transverse energy measured in the detector [GeV]
+PRI_jet_num,PRI,0,0.0,0.0,0.0,"Number of jets (0, 1, 2, or 3; values >= 3 capped at 3)"
+PRI_jet_leading_pt,PRI,327371,40.00926380832961,29.636929460580912,45.392238034595806,Transverse momentum p_T of leading jet (undefined if PRI_jet_num == 0) [GeV]
+PRI_jet_leading_eta,PRI,327371,40.00926380832961,29.636929460580912,45.392238034595806,Pseudorapidity eta of leading jet (undefined if PRI_jet_num == 0)
+PRI_jet_leading_phi,PRI,327371,40.00926380832961,29.636929460580912,45.392238034595806,Azimuthal angle phi of leading jet (undefined if PRI_jet_num == 0) [rad]
+PRI_jet_subleading_pt,PRI,580253,70.91494161845331,61.902632708541994,75.59209769101393,Transverse momentum p_T of subleading jet (undefined if PRI_jet_num <= 1) [GeV]
+PRI_jet_subleading_eta,PRI,580253,70.91494161845331,61.902632708541994,75.59209769101393,Pseudorapidity eta of subleading jet (undefined if PRI_jet_num <= 1)
+PRI_jet_subleading_phi,PRI,580253,70.91494161845331,61.902632708541994,75.59209769101393,Azimuthal angle phi of subleading jet (undefined if PRI_jet_num <= 1) [rad]
+PRI_jet_all_pt,PRI,0,0.0,0.0,0.0,Scalar sum of transverse momenta of all jets [GeV]

@@ -1,0 +1,4 @@
+model_name,best_params,train_time_sec,inference_time_sec,inference_ms_per_1k_events,val_roc_auc_weighted,val_best_threshold,val_best_ams,artifact_path
+Logistic Regression,"{'C': 0.1, 'max_iter': 1000, 'solver': 'lbfgs', 'scaled': True}",4.2481,0.0558,0.3411,0.904448,0.84,2.4166,models/logistic_regression.joblib
+Random Forest,"{'n_estimators': 150, 'max_depth': 20, 'min_samples_leaf': 5, 'max_features': 'sqrt'}",63.5542,0.8681,5.3049,0.934025,0.9,3.5615,models/random_forest.joblib
+XGBoost,"{'max_depth': 8, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'reg_lambda': 5.0, 'best_iteration': 275}",19.5348,0.1929,1.1787,0.937578,0.94,3.8195,models/xgboost.joblib

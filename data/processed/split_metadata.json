@@ -1,0 +1,10 @@
+{
+  "train_events": 490942,
+  "val_events": 163648,
+  "test_events": 163648,
+  "train_signal_pct": 34.16595035666127,
+  "val_signal_pct": 34.16601486116543,
+  "test_signal_pct": 34.16662592882284,
+  "val_weight_scale": 5.0,
+  "test_weight_scale": 5.0
+}

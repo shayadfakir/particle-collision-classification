@@ -1,0 +1,14 @@
+feature,missing_pct_train,median_train,spearman_corr_with_label,description
+ENG_dphi_met_lep,0.0,1.722,-0.3569614903789474,"Wrapped azimuthal separation |Delta phi| in [0, pi] between MET and lepton [rad]"
+ENG_log1p_tau_pt,0.0,3.4896660296497637,0.3149028220558722,Log-compressed hadronic tau transverse momentum log(1 + PRI_tau_pt)
+ENG_tau_lep_pt_asymmetry,0.0,-0.12326667359077349,0.26418640418168493,Normalized transverse momentum asymmetry (tau_pt - lep_pt) / (tau_pt + lep_pt)
+ENG_log1p_sum_pt,0.0,4.8021217011296145,0.21452726315083856,Log-compressed scalar transverse momentum sum log(1 + DER_sum_pt)
+ENG_vis_to_mmc_mass_ratio,15.174093884817353,0.6968743909137123,-0.20841940044865725,Visible tau+lepton invariant mass divided by MMC Higgs mass estimate (NaN if MMC=-999)
+ENG_jet_ht_fraction,0.0,0.3498737647634907,0.16380563650759217,Fraction of total scalar p_T carried by hadronic jets (PRI_jet_all_pt / DER_sum_pt)
+ENG_met_significance_proxy,0.0,2.6519232816245553,-0.13712792359924597,ATLAS MET significance proxy E_T^miss / sqrt(sum E_T) [GeV^(1/2)]
+ENG_pt_balance_vis_met,0.0,0.4296342813812316,-0.13023118372536965,Ratio of MET to scalar sum of visible tau and lepton p_T
+ENG_deta_tau_lep,0.0,0.7270000000000001,-0.12386275631180912,Absolute pseudorapidity separation |eta_tau - eta_lep|
+ENG_dphi_tau_lep,0.0,2.24,0.11226205898068611,"Wrapped azimuthal separation |Delta phi| in [0, pi] between tau and lepton [rad]"
+ENG_log1p_met,0.0,3.5766062116311503,-0.05463350363428697,Log-compressed missing transverse energy log(1 + PRI_met)
+ENG_log1p_lep_pt,0.0,3.7268734536231447,-0.04259725421444262,Log-compressed lepton transverse momentum log(1 + PRI_lep_pt)
+ENG_dphi_met_tau,0.0,1.4921853071795859,-0.006845140876404262,"Wrapped azimuthal separation |Delta phi| in [0, pi] between MET and tau [rad]"

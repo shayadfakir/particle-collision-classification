@@ -1,0 +1,5 @@
+configuration,train_time_sec,val_roc_auc,val_weighted_roc_auc,val_opt_threshold,val_peak_ams
+XGB Baseline 30f (Balanced Weights),7.46,0.90324,0.93653,0.95,3.713
+XGB Engineered 43f (Balanced Weights),9.12,0.90408,0.93731,0.95,3.8077
+XGB Engineered 43f (Unweighted),9.47,0.91397,0.93206,0.82,3.6521
+XGB Engineered 43f (Raw Physics Weights),8.97,0.89933,0.93542,0.05,3.6983
